@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --whoop-bg: #0a0a0b;
+  --whoop-surface: #141416;
+  --whoop-card: #1a1a1d;
+  --whoop-border: #2a2a2e;
+  --whoop-muted: #71717a;
+  --whoop-green: #00c853;
+  --whoop-teal: #00b8d4;
+  --whoop-strain: #ff6b35;
+  --whoop-recovery: #00c853;
+  --whoop-sleep: #7c4dff;
+}
+
+body {
+  background: var(--whoop-bg);
+  color: #fafafa;
+  min-height: 100dvh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Whoop-style ring progress */
+.ring-progress {
+  transform: rotate(-90deg); /* start from top */
+}
+
+.ring-progress circle {
+  fill: none;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.4s ease;
+}

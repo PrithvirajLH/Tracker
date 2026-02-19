@@ -1,0 +1,15 @@
+# Minimal config for db push (project ref from your Supabase URL)
+project_id = "cljypiwdibrgjdurtrky"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+
+[db]
+port = 54322
+shadow_port = 54320
+
+[studio]
+enabled = true
+port = 54323
