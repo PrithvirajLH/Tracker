@@ -7,6 +7,7 @@ const tabs = [
   { href: "/", label: "Today", icon: "◉" },
   { href: "/week", label: "Week", icon: "▦" },
   { href: "/overview", label: "Overview", icon: "◈" },
+  { href: "/motivation", label: "Motivation", icon: "✦" },
 ];
 
 export function Nav() {
